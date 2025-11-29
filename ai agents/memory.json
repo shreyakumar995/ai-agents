@@ -1,0 +1,136 @@
+{
+  "stories": [
+    {
+      "name": "The Quest",
+      "genre": "fantasy",
+      "timestamp": "2025-11-17 03:19:06",
+      "scores": {
+        "creativity": 7,
+        "coherence": 7,
+        "engagement": 7,
+        "overall": 7
+      }
+    },
+    {
+      "name": "alice",
+      "genre": "fanatasy",
+      "timestamp": "2025-11-17 03:20:53",
+      "scores": {
+        "creativity": 7,
+        "coherence": 7,
+        "engagement": 7,
+        "overall": 7
+      }
+    },
+    {
+      "name": "The Quest",
+      "genre": "fantasy",
+      "timestamp": "2025-11-17 03:25:46",
+      "scores": {
+        "creativity": 7,
+        "coherence": 7,
+        "engagement": 7,
+        "overall": 7
+      }
+    },
+    {
+      "name": "The Quest",
+      "genre": "fantasy",
+      "timestamp": "2025-11-17 03:40:34",
+      "scores": {
+        "creativity": 7,
+        "coherence": 7,
+        "engagement": 7,
+        "overall": 7
+      }
+    },
+    {
+      "name": "The Quest",
+      "genre": "fantasy",
+      "timestamp": "2025-11-17 03:41:05",
+      "scores": {
+        "creativity": 7.0,
+        "coherence": 8.0,
+        "engagement": 6.0,
+        "overall": 7.0
+      }
+    },
+    {
+      "name": "The Quest",
+      "genre": "fantasy",
+      "timestamp": "2025-11-17 03:41:12",
+      "scores": {
+        "creativity": 7.0,
+        "coherence": 8.0,
+        "engagement": 6.0,
+        "overall": 7.0
+      }
+    },
+    {
+      "name": "The Quest",
+      "genre": "horror",
+      "timestamp": "2025-11-17 03:42:11",
+      "scores": {
+        "creativity": 7.0,
+        "coherence": 8.0,
+        "engagement": 6.0,
+        "overall": 7.0
+      }
+    },
+    {
+      "name": "The Quest",
+      "genre": "horror",
+      "timestamp": "2025-11-17 03:55:48",
+      "scores": {
+        "creativity": 7.0,
+        "coherence": 8.0,
+        "engagement": 6.0,
+        "overall": 7.0
+      }
+    },
+    {
+      "name": "The Quest",
+      "genre": "horror",
+      "timestamp": "2025-11-17 03:56:14",
+      "scores": {
+        "creativity": 7.0,
+        "coherence": 8.0,
+        "engagement": 6.0,
+        "overall": 7.0
+      }
+    },
+    {
+      "name": "The Quest",
+      "genre": "fantasy",
+      "timestamp": "2025-11-17 04:06:44",
+      "scores": {
+        "creativity": 7.0,
+        "coherence": 8.0,
+        "engagement": 6.0,
+        "overall": 7.0
+      }
+    },
+    {
+      "name": "The Quest",
+      "genre": "mystery",
+      "timestamp": "2025-11-17 04:15:20",
+      "scores": {
+        "creativity": 7.0,
+        "coherence": 8.0,
+        "engagement": 6.0,
+        "overall": 7.0
+      }
+    },
+    {
+      "name": "The Quest",
+      "genre": "adventure",
+      "timestamp": "2025-11-29 23:25:19",
+      "scores": {
+        "creativity": 7.0,
+        "coherence": 8.0,
+        "engagement": 6.0,
+        "overall": 7.0
+      }
+    }
+  ]
+}
