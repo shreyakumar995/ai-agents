@@ -234,26 +234,6 @@ The system generates several output files:
 - **`memory.json`**: Persistent memory of all stories
 - **`logs/`**: Per-stage JSON logs with timestamps
 
-## 🎓 Kaggle Submission Tips
-
-For Kaggle notebook submissions:
-
-1. **Use mock mode** for initial testing
-2. **Record a 3-minute demo** showing:
-   - Console input/output
-   - Agent pipeline execution
-   - Scores and logs generation
-   - Memory persistence
-3. **Include screenshots** of:
-   - Terminal output
-   - Generated files (scores.csv, logs/)
-   - Web UI (if used)
-4. **Document**:
-   - Multi-agent orchestration
-   - Memory usage
-   - Custom tool (random words)
-   - Observability (logs)
-   - Evaluation traces (scores.csv)
 
 ## 🛡️ Safety & Security
 
@@ -292,4 +272,5 @@ For issues, questions, or contributions, please open an issue on GitHub.
 ---
 
 **Built with ❤️ for the AI Story Battle Arena capstone project**
+
 
